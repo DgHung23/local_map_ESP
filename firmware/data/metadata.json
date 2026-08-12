@@ -1,0 +1,110 @@
+{
+  "input": "E:\\Greenwich\\AI_Lab\\esp8266_osm_route_demo\\tan_binh.osm",
+  "format_version": 2,
+  "seed": 20260725,
+  "projected_crs": "EPSG:32648",
+  "nodes": 1443,
+  "directed_edges": 3444,
+  "map_segments": 1893,
+  "map_points": 4344,
+  "places": [
+    {
+      "index": 0,
+      "name": "P1 Ga den T3 Tang 1",
+      "osm_node": 12878563582,
+      "x": 39831,
+      "y": 63730
+    },
+    {
+      "index": 1,
+      "name": "P2 Lu Gia",
+      "osm_node": 5765384642,
+      "x": 38714,
+      "y": 2632
+    },
+    {
+      "index": 2,
+      "name": "P3 Tan Son Nhi",
+      "osm_node": 366377198,
+      "x": 0,
+      "y": 38599
+    },
+    {
+      "index": 3,
+      "name": "P4 Hem 259 Le Van Sy",
+      "osm_node": 4415562929,
+      "x": 60693,
+      "y": 33821
+    },
+    {
+      "index": 4,
+      "name": "P5 Bau Cat",
+      "osm_node": 366415511,
+      "x": 29509,
+      "y": 31041
+    },
+    {
+      "index": 5,
+      "name": "P6 Nhat Chi Mai",
+      "osm_node": 5757459747,
+      "x": 16275,
+      "y": 55600
+    },
+    {
+      "index": 6,
+      "name": "P7 Khuong Viet",
+      "osm_node": 366432208,
+      "x": 13552,
+      "y": 5905
+    },
+    {
+      "index": 7,
+      "name": "P8 Hem 69 Tran Quoc Hoa",
+      "osm_node": 11412849321,
+      "x": 56520,
+      "y": 53155
+    },
+    {
+      "index": 8,
+      "name": "P9 Cuu Long",
+      "osm_node": 2930530328,
+      "x": 55265,
+      "y": 16007
+    },
+    {
+      "index": 9,
+      "name": "Diem 10",
+      "osm_node": 2078950665,
+      "x": 38516,
+      "y": 46357
+    }
+  ],
+  "route_count": 90,
+  "route_length_m": {
+    "min": 1805,
+    "max": 6385,
+    "average": 3857.5
+  },
+  "route_points": {
+    "min": 18,
+    "max": 101,
+    "average": 54.0
+  },
+  "navigation_steps": {
+    "min": 6,
+    "max": 24,
+    "average": 14.0
+  },
+  "files": {
+    "map.bin": 24960,
+    "places.bin": 332,
+    "routes.bin": 30940
+  },
+  "total_bytes": 56232,
+  "bounds_projected": {
+    "min_x": 678146.1901264556,
+    "min_y": 1190970.766051968,
+    "max_x": 682531.8206624782,
+    "max_y": 1195736.7309705939
+  }
+}
